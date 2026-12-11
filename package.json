@@ -26,7 +26,7 @@
         "eslint-plugin-react-hooks": "^7.0.0",
         "prettier": "^3.9.8",
         "prettier-plugin-tailwindcss": "^0.8.1",
-        "typescript-eslint": "^8.70.0"
+        "typescript-eslint": "^8.75.0"
     },
     "dependencies": {
         "@dnd-kit/core": "^6.3.1",
